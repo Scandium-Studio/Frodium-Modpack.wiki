@@ -20,6 +20,7 @@ This wiki is still being developed. Do you want to contribute to this wiki? Very
 #### While editing...
 Because this Wiki can be edited by anyone, this is the common effort of all players in our community, please do not destroy or maliciously edit! At the same time, please pay attention to the simplicity of typesetting when editing, so that readers can easily understand what you want to express!
 
-Hope Everyone have a good day :)
-Scandium Studios
+Hope Everyone have a good day :)  
+
+Scandium Studios  
 2023/5/22
