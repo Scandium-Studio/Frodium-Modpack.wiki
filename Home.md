@@ -13,7 +13,7 @@ The contents of this wiki include:
 * Customize Frodium's built-in resource pack.
 * And more...
 
-Similarly, we also have a Chinese wiki on Gitgee, Frodium welcomes more languages ​​to join - as long as you can translate it accurately - you can send your translated wiki link to scandium3321st@outlook.com, after initial review After that, Frodium will accept your work!
+Similarly, we also have a Chinese wiki on Gitgee, Frodium welcomes more languages ​​to join - as long as you can translate it accurately - you can send your translated wiki link to scandium3321st@outlook.com, after initial review, Frodium will accept your work!
 
 ---
 ### Be a contributor!
